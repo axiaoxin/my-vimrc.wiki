@@ -1,1 +1,0 @@
-https://github.com/ycm-core/YouCompleteMe/wiki/Building-Vim-from-source
