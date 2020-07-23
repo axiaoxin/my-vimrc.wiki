@@ -49,3 +49,5 @@ make fisrt && make install
 
 /usr/local/bin/vim --version
 ```
+
+Building Vim from source: <https://github.com/ycm-core/YouCompleteMe/wiki/Building-Vim-from-source>
