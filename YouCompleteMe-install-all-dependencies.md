@@ -14,3 +14,7 @@ npm config set registry https://registry.npm.taobao.org
 ```
 curl -sSf https://sh.rustup.rs | sh
 ```
+
+```
+yum install java
+```
