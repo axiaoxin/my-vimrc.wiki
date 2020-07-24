@@ -1,6 +1,10 @@
+```
 yum install go
 go env -w GO111MODULE=on
 go env -w GOPROXY=https://goproxy.io,direct
+```
 
+```
 yum install npm
 npm config set registry https://registry.npm.taobao.org
+```
