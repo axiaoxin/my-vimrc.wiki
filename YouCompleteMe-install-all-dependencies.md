@@ -51,6 +51,9 @@ make --version
 
 ```
 wget http://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.gz
+tar xzf gcc-9.3.0.tar.gz
+cd gcc-9.3.0
+./configure --disable-multilib
 ```
 
 升级glibc 下载源码编译 http://ftp.gnu.org/gnu/glibc/
