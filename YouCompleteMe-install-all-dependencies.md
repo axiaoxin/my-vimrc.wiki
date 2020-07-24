@@ -19,12 +19,10 @@ rust被墙无法直接成功安装，手动安装
 curl -sSf https://sh.rustup.rs | sh
 ```
 
-支持java需安装jdtls，也是无法下载，通过其他手动下载后解压到 `~/.vim/plugged/YouCompleteMe/third_party/ycmd/third_party/eclipse.jdt.ls/target/repository`
+支持java需安装jdtls，也是无法下载
 
 ```
 yum install java
 
 # download jdtls at http://download.eclipse.org/jdtls/milestones/
-
-~/.vim/plugged/YouCompleteMe/third_party/ycmd/third_party/eclipse.jdt.ls/target/repository
 ```
