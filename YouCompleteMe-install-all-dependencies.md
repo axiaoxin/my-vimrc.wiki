@@ -1,3 +1,5 @@
+https://github.com/ycm-core/YouCompleteMe/wiki/Full-Installation-Guide
+
 ```
 yum install go
 go env -w GO111MODULE=on
