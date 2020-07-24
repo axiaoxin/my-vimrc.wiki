@@ -32,6 +32,21 @@ yum install java
 
 ERR: `OSError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found`, 升级glibc，依赖升级make、gcc
 
+
+升级make ： 下载源码 http://ftp.gnu.org/gnu/make/ 编译安装
+
+```
+wget http://ftp.gnu.org/gnu/make/make-4.1.tar.gz
+tar xzf make-4.1.tar.gz
+cd make-4.1/
+./configure
+make
+make install
+mv /usr/bin/make /usr/bin/make.old
+ln /usr/local/bin/make /usr/bin/make
+make --version
+```
+
 升级 gcc
 
 ```
@@ -39,4 +54,15 @@ yum install centos-release-scl scl-utils-build
 yum install -y devtoolset-8-toolchain
 scl enable devtoolset-8 bash
 gcc --version
+```
+
+升级glibc 下载源码编译 http://ftp.gnu.org/gnu/glibc/
+
+```
+wget http://ftp.gnu.org/gnu/glibc/glibc-2.31.tar.gz
+tar xzf glibc-2.31.tar.gz
+cd glibc-2.31/
+mkdir build; cd build
+../glibc-2.31/configure --prefix=/usr/lib64/glibc-2.31
+make && make install
 ```
