@@ -47,13 +47,10 @@ ln /usr/local/bin/make /usr/bin/make
 make --version
 ```
 
-升级 gcc
+升级 gcc 下载源码编译安装 http://ftp.gnu.org/gnu/gcc/
 
 ```
-yum install centos-release-scl scl-utils-build
-yum install -y devtoolset-8-toolchain
-scl enable devtoolset-8 bash
-gcc --version
+wget http://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.gz
 ```
 
 升级glibc 下载源码编译 http://ftp.gnu.org/gnu/glibc/
