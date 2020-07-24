@@ -26,3 +26,17 @@ yum install java
 ```
 
 依赖 jdt.ls，下载太慢，其他方式下载 http://download.eclipse.org/jdtls/snapshots/jdt-language-server-0.57.0-202006172108.tar.gz 后 手动将 tar.gz 文件放到：`~/.vim/plugged/YouCompleteMe/third_party/ycmd/third_party/eclipse.jdt.ls/target/cache/jdt-language-server-0.57.0-202006172108.tar.gz`
+
+
+启动 VIM 如果有 ERR 提示，可以在 `tmp/ycmd_xxx_stderr_xxxx.log中查看`
+
+ERR: `OSError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by /root/.vim/plugged/YouCompleteMe/third_party/ycmd/third_party/clang/lib/libclang.so.10)`
+
+升级 gcc
+
+```
+yum install centos-release-scl scl-utils-build
+yum install -y devtoolset-8-toolchain
+scl enable devtoolset-8 bash
+gcc --version
+```
