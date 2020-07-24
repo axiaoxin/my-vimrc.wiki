@@ -30,7 +30,7 @@ yum install java
 
 启动 VIM 如果有 ERR 提示，可以在 `tmp/ycmd_xxx_stderr_xxxx.log中查看`
 
-ERR: `OSError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by /root/.vim/plugged/YouCompleteMe/third_party/ycmd/third_party/clang/lib/libclang.so.10)`
+ERR: `OSError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found`, 升级glibc，依赖升级make、gcc
 
 升级 gcc
 
