@@ -66,3 +66,5 @@ mkdir build; cd build
 ../glibc-2.31/configure --prefix=/usr/lib64/glibc-2.31
 make && make install
 ```
+
+The ycmd server SHUT DOWN 问题定位方法：https://github.com/ycm-core/YouCompleteMe/issues/914#issuecomment-39057888
