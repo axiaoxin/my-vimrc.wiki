@@ -1,7 +1,7 @@
 **MacOS 升级 VIM**
 
 ```
-brew install vim --with-override-system-vi
+brew install vim
 ```
 
 **CentOS 升级 VIM**
